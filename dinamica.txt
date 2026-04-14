@@ -1,0 +1,78 @@
+Dinâmica: Setup Senai
+Preparação:
+Como você tem 6 equipes, recomendo imprimir múltiplas cópias das cartas essenciais (Placa-Mãe, CPU, RAM, etc.) para que todos tenham a chance de montar o básico. Para os itens específicos (Placa de Vídeo, Adaptador Wi-Fi), você pode deixar menos cópias na mesa para forçar a competição e o pensamento crítico ("Se não conseguimos a placa de vídeo, nosso PC Gamer vai ter que rodar no vídeo integrado!").
+
+A Regra do Jogo:
+
+Você anuncia o Cenário da Rodada (ex: "O cliente precisa de um Servidor").
+
+As equipes têm 1 minuto para debater qual a prioridade de peças.
+
+A cada rodada, 1 representante da equipe vai até a mesa e pega apenas 1 carta.
+
+Após 10 ou 12 rodadas de compra, as equipes apresentam "o computador" que conseguiram montar.
+
+Cartas Disponiveis:
+PLACA DE SOM
+DISCO SSD
+GABINETE
+PLACA-MÃE
+MOUSE
+PLACA DE SOM
+ADAPTADOR WIFI
+CPU
+PEN DRIVE
+MEMÓRIA RAM
+ADAPTADOR BLUETOOTH
+PLACA DE VIDEO
+PLACA DE REDE
+MONITOR
+TECLADO
+FONTE
+HEAD PHONE
+
+
+Cenários e Sistema de Pontuação
+Para cada cenário, a equipe ganha pontos se tiver a base obrigatória para o PC ligar (CPU, Placa-mãe, RAM, Fonte, SSD, Gabinete). Os pontos extras vêm de quão bem eles adaptaram a máquina ao cenário pedido.
+
+Cenário 1: O Desenvolvedor Full-Stack / Máquina de Virtualização
+O Pedido: "Um programador precisa de uma máquina para rodar o Visual Studio, rodar bancos de dados localmente e subir máquinas virtuais (Linux e Windows) no VirtualBox."
+
+Cartas Valiosas (Além do Básico):
+
+Múltiplas Memórias RAM: (Essencial para alocar memória para o VirtualBox).
+
+Monitor Extra: (Para produtividade codificando de um lado e testando do outro).
+
+Adaptador Wi-Fi / Rede: (Para baixar pacotes e dependências).
+
+Cenário 2: Servidor de Arquivos e Banco de Dados
+O Pedido: "Uma pequena empresa precisa de um servidor local seguro e rápido para armazenar arquivos e rodar um banco de dados."
+
+Cartas Valiosas:
+
+Placa de Rede: (Altíssima prioridade para um servidor).
+
+Múltiplos Discos SSD: (Você pode perguntar se eles fariam um arranjo RAID).
+
+Pegadinha: Se a equipe gastou rodadas pegando Placa de Vídeo, Placa de Som ou Headphone para este cenário, eles perdem pontos, pois servidores geralmente são headless (operam sem monitor/periféricos após a configuração) e focam em eficiência energética.
+
+Cenário 3: PC Gamer e Streamer
+O Pedido: "Um cliente quer rodar jogos de última geração e transmitir ao vivo na internet."
+
+Cartas Valiosas:
+
+Placa de Vídeo: (Prioridade máxima, quem pegar primeiro tem vantagem).
+
+Placa de Som & Headphone: (Essencial para qualidade de áudio na stream).
+
+Placa de Rede: (Melhor que o Adaptador Wi-Fi para evitar latência em jogos online).
+
+Cenário 4: Computador de Recepção / Ponto de Venda (Caixa)
+O Pedido: "O computador vai ficar na recepção de uma loja apenas para acessar o sistema web de vendas."
+
+Cartas Valiosas:
+
+Monitor, Teclado, Mouse e Adaptador Wi-Fi: (Foco total no básico).
+
+Pegadinha: Aqui o objetivo é o custo-benefício. A equipe que usar menos cartas complexas ganha. Se alguém colocar uma Placa de Vídeo no PC do caixa, perde pontos por "gastar dinheiro do cliente à toa".

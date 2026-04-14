@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup SENAI - O Game</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- TELA 1: BEM-VINDO -->
+    <section id="screen-welcome" class="screen active">
+        <div class="welcome-container">
+            <div class="logo-glow">
+                <i class="fas fa-microchip"></i>
+            </div>
+            <h1 class="game-title">SETUP SENAI</h1>
+            <p class="game-subtitle">O Game do PC Ideal</p>
+            <p class="game-desc">Monte o computador perfeito para cada cenário.<br>Escolha com sabedoria, cada carta conta!</p>
+            <button class="btn btn-primary btn-lg pulse" onclick="Game.goToTeams()">
+                <i class="fas fa-play"></i> INICIAR JOGO
+            </button>
+        </div>
+    </section>
+
+    <!-- TELA 2: CADASTRO DE EQUIPES -->
+    <section id="screen-teams" class="screen">
+        <div class="container">
+            <h2><i class="fas fa-users"></i> Cadastro de Equipes</h2>
+            <p class="section-desc">Adicione de 2 a 6 equipes para competir</p>
+            
+            <div class="teams-setup">
+                <div class="team-input-group">
+                    <input type="text" id="team-name-input" placeholder="Nome da equipe..." maxlength="25">
+                    <button class="btn btn-accent" onclick="Game.addTeam()">
+                        <i class="fas fa-plus"></i> Adicionar
+                    </button>
+                </div>
+
+                <div id="teams-list" class="teams-list"></div>
+
+                <button class="btn btn-primary btn-lg" id="btn-start-game" onclick="Game.startGame()" disabled>
+                    <i class="fas fa-gamepad"></i> COMEÇAR JOGO
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TELA 3: SELEÇÃO DE CENÁRIO -->
+    <section id="screen-scenario" class="screen">
+        <div class="container">
+            <h2><i class="fas fa-map"></i> Escolha o Cenário</h2>
+            <p class="section-desc">Selecione o cenário que as equipes vão montar</p>
+            <div id="scenarios-grid" class="scenarios-grid"></div>
+            
+            <div class="nav-buttons">
+                <button class="btn btn-secondary" onclick="Game.showFinalRanking()" id="btn-final-ranking" style="display:none">
+                    <i class="fas fa-trophy"></i> Ver Ranking Final
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TELA 4: SELEÇÃO DE CARTAS -->
+    <section id="screen-cards" class="screen">
+        <div class="container">
+            <div class="scenario-header" id="current-scenario-header"></div>
+
+            <div class="teams-tabs" id="teams-tabs"></div>
+
+            <div id="cards-area" class="cards-area">
+                <div class="cards-info">
+                    <div class="info-badge" id="cards-count-badge">
+                        <i class="fas fa-layer-group"></i> Cartas selecionadas: <span id="cards-count">0</span>
+                    </div>
+                </div>
+
+                <div class="cards-grid" id="cards-grid"></div>
+
+                <div class="team-actions">
+                    <button class="btn btn-success" id="btn-team-done" onclick="Game.markTeamDone()">
+                        <i class="fas fa-check-circle"></i> Equipe Finalizou
+                    </button>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn btn-primary btn-lg" id="btn-calc-scores" onclick="Game.calculateScenarioScores()" style="display:none">
+                    <i class="fas fa-calculator"></i> CALCULAR PONTUAÇÃO
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TELA 5: RESULTADO DO CENÁRIO -->
+    <section id="screen-results" class="screen">
+        <div class="container">
+            <h2><i class="fas fa-star"></i> Resultado do Cenário</h2>
+            <h3 id="result-scenario-title" class="result-scenario-title"></h3>
+            
+            <div id="results-container" class="results-container"></div>
+
+            <div class="nav-buttons">
+                <button class="btn btn-primary btn-lg" onclick="Game.goToScenarioSelect()">
+                    <i class="fas fa-arrow-right"></i> Próximo Cenário
+                </button>
+                <button class="btn btn-accent btn-lg" onclick="Game.showFinalRanking()">
+                    <i class="fas fa-trophy"></i> Ranking Final
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TELA 6: RANKING FINAL -->
+    <section id="screen-ranking" class="screen">
+        <div class="container">
+            <h2 class="ranking-title"><i class="fas fa-trophy"></i> RANKING FINAL</h2>
+            
+            <div id="podium" class="podium"></div>
+            <div id="ranking-list" class="ranking-list"></div>
+
+            <div class="nav-buttons">
+                <button class="btn btn-secondary" onclick="Game.goToScenarioSelect()">
+                    <i class="fas fa-arrow-left"></i> Continuar Jogando
+                </button>
+                <button class="btn btn-primary btn-lg" onclick="Game.resetGame()">
+                    <i class="fas fa-redo"></i> Novo Jogo
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL DE DETALHES -->
+    <div id="modal-overlay" class="modal-overlay" onclick="Game.closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="Game.closeModal()"><i class="fas fa-times"></i></button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
